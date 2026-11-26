@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls", "delegate_permission/common.use_as_origin"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.mihenklabs.tilmiz",
+    "sha256_cert_fingerprints": ["1D:47:90:F9:7D:E9:DD:16:B7:64:5F:62:01:2B:80:6B:77:84:B2:D5:9B:EC:3A:76:D7:C1:E7:F0:56:37:D1:51"]
+  }
+}]
