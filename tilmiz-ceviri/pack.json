@@ -1,0 +1,80 @@
+{
+ "ver": "1",
+ "title": "Çevrimdışı çeviri (Arapça, Türkçe, İngilizce)",
+ "source": "Mozilla Firefox Translations modelleri 3.0 (MPL-2.0)",
+ "size": 77241553,
+ "files": [
+  {
+   "pair": "entr",
+   "type": "lex",
+   "name": "lex.50.50.entr.s2t.bin",
+   "size": 1142021
+  },
+  {
+   "pair": "entr",
+   "type": "model",
+   "name": "model.entr.intgemm.alphas.bin",
+   "size": 13065518
+  },
+  {
+   "pair": "tren",
+   "type": "lex",
+   "name": "lex.50.50.tren.s2t.bin",
+   "size": 1817316
+  },
+  {
+   "pair": "entr",
+   "type": "vocab",
+   "name": "vocab.entr.spm",
+   "size": 335980
+  },
+  {
+   "pair": "tren",
+   "type": "model",
+   "name": "model.tren.intgemm.alphas.bin",
+   "size": 11959737
+  },
+  {
+   "pair": "tren",
+   "type": "vocab",
+   "name": "vocab.tren.spm",
+   "size": 349554
+  },
+  {
+   "pair": "enar",
+   "type": "vocab",
+   "name": "vocab.enar.spm",
+   "size": 351089
+  },
+  {
+   "pair": "enar",
+   "type": "model",
+   "name": "model.enar.intgemm.alphas.bin",
+   "size": 22272394
+  },
+  {
+   "pair": "aren",
+   "type": "vocab",
+   "name": "vocab.aren.spm",
+   "size": 349058
+  },
+  {
+   "pair": "aren",
+   "type": "model",
+   "name": "model.aren.intgemm.alphas.bin",
+   "size": 22770191
+  },
+  {
+   "pair": "aren",
+   "type": "lex",
+   "name": "lex.50.50.aren.s2t.bin",
+   "size": 1623998
+  },
+  {
+   "pair": "enar",
+   "type": "lex",
+   "name": "lex.50.50.enar.s2t.bin",
+   "size": 1204697
+  }
+ ]
+}
