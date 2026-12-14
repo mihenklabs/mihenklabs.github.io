@@ -55,6 +55,7 @@ section h2{font-size:1.7rem;margin:0 0 8px}
 section p.sub{color:var(--muted);margin:0 0 26px;max-width:40em}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px}
+.apps .card{display:flex;flex-direction:column;gap:6px}.apps .card .ar{font-size:1.6rem;line-height:1.3}.apps .card p{flex:1}.apps .card .btns{margin-top:6px}
 .card h3{margin:0 0 6px;font-size:1.08rem}
 .card p{margin:0;color:var(--muted);font-size:.96rem}
 .card .ico{font-size:1.5rem;display:block;margin-bottom:8px}
@@ -153,6 +154,15 @@ footer .links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:12px}
       <details class="q"><summary>Çocuklar kullanabilir mi?</summary><p>Uygulama 7 yaş ve üzeri için uygundur: kişisel veri toplamaz, reklam göstermez, çocuklara uygun olmayan kelimeler gösterilmez.</p></details>
       <details class="q"><summary>İnternetsiz çalışır mı?</summary><p>Evet. Bir kez açıldıktan sonra internet olmadan da kullanılabilir.</p></details>
     </section>
+    <section id="uygulamalar">
+      <h2>Mihenk Labs uygulamaları</h2>
+      <p class="sub">Aynı ilkelerle yapılan diğer uygulamalarımız: ücretsiz, reklamsız, veri toplamaz.</p>
+      <div class="grid apps">
+        <div class="card"><span class="ar" lang="ar" dir="rtl" style="color:#5A2A27">عثمانلیجه</span><h3>Tilmiz Osmanlıca</h3><p>Osmanlı Türkçesi okumayı öğren: harfler, kurallar, okuma antrenmanı.</p><div class="btns"><a class="btn" href="/osmanlica.html">Tanıtım</a><a class="btn primary" href="/tilmiz-osmanlica/">Aç</a></div></div>
+        <div class="card"><span class="ar" lang="ar" dir="rtl" style="color:#23415F">تَجْوِيد</span><h3>Tilmiz Tecvid</h3><p>Kur’an okumada tecvid kurallarını adım adım öğren.</p><div class="btns"><a class="btn" href="/tecvid.html">Tanıtım</a><a class="btn primary" href="/tilmiz-tecvid/">Aç</a></div></div>
+      </div>
+    </section>
+
 
   </main>
 
