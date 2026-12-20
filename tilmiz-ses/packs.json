@@ -1,0 +1,27 @@
+[
+ {
+  "id": "kelime",
+  "title": "Kelime sesleri",
+  "desc": "Sözlükteki kelimeler, insan sesine yakın seslendirme (11.653 kayıt)",
+  "ver": "7563d3fe",
+  "size": 41609834,
+  "index": "kelime/index.7563d3fe.json",
+  "parts": [
+   "kelime/p0.7563d3fe.bin",
+   "kelime/p1.7563d3fe.bin"
+  ]
+ },
+ {
+  "id": "cumle",
+  "title": "Cümle sesleri",
+  "desc": "Diyaloglar ve örnek cümleler (5.300 kayıt)",
+  "ver": "016067d1",
+  "size": 53145816,
+  "index": "cumle/index.016067d1.json",
+  "parts": [
+   "cumle/p0.016067d1.bin",
+   "cumle/p1.016067d1.bin",
+   "cumle/p2.016067d1.bin"
+  ]
+ }
+]
