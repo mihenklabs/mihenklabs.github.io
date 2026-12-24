@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AntiDopamine Gizlilik Politikası</title>
+<style>
+/* VOICE: calm, plain, reassuring; a legal page that reads like a kind note.
+   IDEA: the app's own breathing circle, a quiet seal of "nothing leaves the phone".
+   PICTURE: the ring-and-dot mark beside the one-line promise.
+   COLOUR and TYPE: the app's sage #5E7A57 and #A8C3A0 on warm white; night is deep sage. System fonts only (no outside requests).
+   LAYOUT: one readable column, promise band first, then sections with short headings. */
+:root{color-scheme:light dark;--bg:light-dark(#f7f8f3,#141a13);--ink:light-dark(#1d241b,#e8eee5);--mute:light-dark(#55604f,#a9b5a4);--sage:#5e7a57;--sage2:light-dark(#dfe8db,#25301f);--line:light-dark(#d6ddd1,#2e3a2b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.hero{background:var(--sage);color:#f7f8f3}
+.wrap{max-width:760px;margin:0 auto}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;font-weight:600;margin:0 0 14px;text-wrap:balance}
+.promise{font-size:20px;margin:0;max-width:34ch}
+.meta{margin:18px 0 0;font-size:14px;color:#dfe8db}
+svg.mark{width:clamp(96px,18vw,150px);height:auto}
+h2{font-size:22px;font-weight:600;margin:40px 0 10px}
+p,li{max-width:68ch}
+.muted{color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;background:var(--sage2)}
+ul{padding-left:20px}li{margin:8px 0}
+.note{background:var(--sage2);border-radius:14px;padding:16px 18px;margin-top:12px}
+a{color:inherit}
+@media(max-width:600px){.top{grid-template-columns:1fr}svg.mark{order:-1;width:84px}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="band hero">
+  <div class="wrap top">
+    <div>
+      <h1>AntiDopamine Gizlilik Politikası</h1>
+      <p class="promise">Hiçbir veri telefonundan dışarı çıkmaz. Uygulamanın internet izni bile yok.</p>
+      <p class="meta">Son güncelleme: 25 Aralık 2026 · Geliştirici: mihenklabs</p>
+    </div>
+    <svg class="mark" viewBox="0 0 108 108" aria-hidden="true">
+      <circle cx="54" cy="54" r="40" fill="#6c8a64"/>
+      <circle cx="54" cy="54" r="27" fill="none" stroke="#f7f8f3" stroke-width="4.2"/>
+      <circle cx="54" cy="54" r="5.6" fill="#f7f8f3"/>
+    </svg>
+  </div>
+</header>
+
+<main class="band">
+<div class="wrap">
+  <h2>Kısaca</h2>
+  <p><strong>AntiDopamine hiçbir veriyi cihazından dışarı göndermez.</strong> Uygulamanın internet izni yoktur. Sunucumuz, hesabımız, reklamımız ve analitik aracımız yoktur. Senin hakkında bildiğimiz her şey yalnızca senin telefonunda durur ve istediğin an silebilirsin.</p>
+
+  <h2>Hangi bilgiler, nerede, neden?</h2>
+  <table class="stack">
+    <thead><tr><th>Bilgi</th><th>Nerede</th><th>Neden</th></tr></thead>
+    <tbody>
+      <tr><td>Yüklü uygulamaların listesi ve verdiğin kategoriler (Temel / Nötr / Dikkat dağıtıcı)</td><td>Cihazda</td><td>Sade ana ekranı ve kapıların hangi uygulamada çalışacağını bilmek için</td></tr>
+      <tr><td>Dikkat dağıtıcı uygulamalardaki oturum süreleri, kapı kayıtları, serbest hak kullanımları ve yazdığın kısa sebepler</td><td>Cihazda</td><td>Bekleme süresini, oturum merdivenini ve içgörüleri hesaplamak için</td></tr>
+      <tr><td>Gün sonu cevapların (1–5), isteğe bağlı notların ve dürtü günlüğü cevapların</td><td>Cihazda</td><td>Memnuniyet ile kullanımı yan yana gösterebilmek için</td></tr>
+      <tr><td>Kendine yazdığın notlar ve alternatif listen</td><td>Cihazda</td><td>Kapıda sana hatırlatmak için</td></tr>
+      <tr><td>Ayarların (profil, gece modu saatleri, seçtiğin DNS filtresi vb.)</td><td>Cihazda</td><td>Tercihlerini hatırlamak için</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Ham kayıtlar (oturumlar, kapı kayıtları, dürtü cevapları) <strong>90 gün sonra otomatik olarak silinir</strong>; yerlerine yalnızca günlük toplamlar kalır. Notların, alternatiflerin ve gün sonu cevapların sen silene kadar durur.</p>
+
+  <h2>İzinler</h2>
+  <ul>
+    <li><strong>Varsayılan ana ekran:</strong> Sade ana ekranı göstermek ve dikkat dağıtıcı uygulamaları açmadan önce kapıyı göstermek için.</li>
+    <li><strong>Kullanım erişimi:</strong> Hangi uygulamanın önde olduğunu ve ne kadar süre kaldığını anlamak için. Bu bilgi Android'in kendi kullanım istatistiklerinden cihazda okunur.</li>
+    <li><strong>Diğer uygulamaların üzerinde gösterme:</strong> Bildirimden açılan uygulamalarda kapıyı, süre çipini, kararmayı ve alttan açılan soruyu göstermek için.</li>
+    <li><strong>Bildirimler:</strong> Uygulamanın arka planda çalıştığını gösteren sessiz bildirim ve gün sonu sorusu için.</li>
+    <li><strong>Erişilebilirlik hizmeti (isteğe bağlı):</strong> Yalnızca Instagram ve YouTube'da Reels, Keşfet ve Shorts bölümlerine girdiğini tanımak ve seni o bölümden geri çıkarmak için. Ekrandaki içerik <strong>saklanmaz, kaydedilmez ve gönderilmez</strong>; o anki ekran düzeni yalnızca bellekte, belirli bölüm işaretleriyle karşılaştırılır ve hemen bırakılır. Yazı yazarken araya girmemek için yazı yazıldığı anlaşılır; <strong>yazdığın metin okunmaz.</strong> Bu izni vermeden önce uygulama içinde açık bir açıklama gösterilir ve onayın istenir.</li>
+    <li><strong>Rahatsız Etmeyin erişimi (isteğe bağlı, Android 15+):</strong> Yalnızca ekranı gri yapmak için. Hiçbir bildirim veya ses susturulmaz.</li>
+    <li><strong>Açılışta başlama:</strong> Telefon yeniden başladığında arka plan izlemesini sürdürmek için.</li>
+  </ul>
+
+  <h2>+18 koruması</h2>
+  <p>AntiDopamine internet trafiğine dokunmaz. Bu özellik, Android'in kendi <strong>Özel DNS</strong> ayarına bir aile filtresi (CleanBrowsing veya Cloudflare) girmen için yol gösterir. Filtreyi Android uygular ve filtre sağlayıcısının kendi gizlilik politikası geçerlidir. AntiDopamine yalnızca bu ayarın açık olup olmadığını cihazda okur.</p>
+
+  <h2>Yedekleme</h2>
+  <p>AntiDopamine, Android'in yedekleme ve cihazdan cihaza aktarma özelliklerini kendi verileri için kapatır: verilerin Google hesabındaki cihaz yedeğine alınmaz ve yeni telefona aktarılmaz. Bazı telefon üreticilerinin kendi aktarım araçları bu ayarı farklı uygulayabilir; böyle bir aracı kullanırsan aktarım o aracın sorumluluğundadır.</p>
+
+  <h2>Verilerini silmek</h2>
+  <p>Ayarlar → Gizlilik ve veri → <strong>Tüm verilerimi sil</strong>. Bu işlem bu cihazdaki tüm AntiDopamine verilerini kalıcı olarak siler. Uygulamayı kaldırmak da tüm verileri siler; yedek alınmadığı için yeniden kurduğunda veriler geri gelmez.</p>
+
+  <h2>Çocuklar</h2>
+  <p>AntiDopamine 18 yaş ve üzeri kullanıcılar için tasarlanmıştır ve çocuklara yönelik değildir.</p>
+
+  <h2>Değişiklikler ve iletişim</h2>
+  <p>Bu politika değişirse bu sayfada ve mağaza sayfasında güncellenir.</p>
+  <p>İletişim: <strong>mihenklabs</strong> — mihenklabs@gmail.com</p>
+</div>
+</main>
+</body>
+</html>
